@@ -1,0 +1,158 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+.products{
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;}
+
+body {
+  background-color: #f5f5f5;
+}
+
+header {
+  background-color: #eb5c15;
+  color: rgb(15, 15, 15);
+  padding: 15px 30px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  padding-right: 100px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  padding-right: 680px;
+
+}
+
+nav ul li a {
+  color: rgb(11, 11, 11);
+  text-decoration: none;
+}
+
+nav ul li a:hover {
+  color: #fcf9f8;
+}
+
+.contact {
+  display: flex;
+  gap: 15px;
+  font-size: 14px;
+}
+
+.contact i {
+  color: #ff6600;
+  margin-right: 5px;
+}
+
+.hero {
+  text-align: center;
+  padding: 40px;
+}
+
+.hero img {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+}
+
+.hero p {
+  color: #555;
+  font-size: 18px;
+  margin-top: 10px;
+}
+div img{
+  
+  width: 100%;
+  height: 700px;
+  background-image: url('img/images/img3.jpg');
+  object-fit: cover;
+  
+}
+.container {
+  position: relative;
+}
+
+.container {
+  position: absolute;
+  bottom: 170px;
+  right: 20px;
+  color: rgb(254, 252, 252);
+  padding-left: 100px;
+  padding-right: 100px;
+  font-size: x-large;
+  font-style: oblique;
+  align-items: center;
+  
+  
+}
+div p{
+     color: #f2eded;
+  font-size: 25px;
+  margin-top: 10px;
+  padding-bottom:100px;
+  position: absolute;
+  
+}
+#gym {
+    
+     padding-left: 100px;
+     padding-top: 190px;
+     padding-right: 100px;
+     padding-bottom: 10px;
+     background-color: #373a42e8;
+     background-position: 10px;
+    
+}
+#gym p{
+  position: relative;
+  bottom: 1150px;
+  left: 390px;
+  font-size: 67px;
+  color: #e4ece2;
+  font-style: inherit;
+}
+#name p{
+  position: relative;
+  bottom: 870px;
+  left: 565px;
+  font-size: x-large;
+  color: #7fbe6f;
+  
+}
+
+#naame p{
+  left: 3px;
+  font-size: 25px;
+  bottom: 900px;
+}
+#para{
+background-color: rgb(16, 15, 15);
+color: #f8f5f5;
+margin-right: 400px;
+}
+.gokul{
+  color: red;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  background: yellow;
+  size: 20px;
+  padding: 10px;
+  text-align: center;
+  width: 150px;
+  margin-left: 100px;
+  margin-bottom: 100px;
+}
